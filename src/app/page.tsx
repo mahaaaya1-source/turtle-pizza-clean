@@ -46,7 +46,7 @@ const HomePage = () => {
   const handleOrder = () => {
     if (!canOrder) return;
 
-    // Формат заказа по ТЗ: { dishId: qty }
+    
     const payload = cartItems.reduce((acc, item) => {
       acc[item.id] = item.quantity;
       return acc;
@@ -100,7 +100,7 @@ const HomePage = () => {
         </button>
       </div>
 
-      {/* Checkout Modal (как по ТЗ) */}
+     
       {isCheckoutOpen && (
         <div
           role="dialog"
@@ -149,7 +149,7 @@ const HomePage = () => {
                   <div style={{ fontWeight: 800 }}>{orderTotal} KGS</div>
                 </div>
 
-                {/* Форма пользователя (по ТЗ) */}
+                
                 <div className="mb-2">
                   <input
                     className="form-control mb-2"
