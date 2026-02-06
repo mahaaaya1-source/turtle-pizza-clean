@@ -17,7 +17,7 @@ const AdminOrdersPage = () => {
 
   useEffect(() => {
     dispatch(fetchOrders());
-    dispatch(fetchDishes()); // нужно для названий/цен
+    dispatch(fetchDishes()); 
   }, [dispatch]);
 
   const dishesMap = useMemo(() => {
